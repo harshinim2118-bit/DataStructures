@@ -1,0 +1,21 @@
+linked list example:
+    insert(10);
+    insert(20);
+    insert(30);
+     
+output:
+Linked List: 30 -> 20 -> 10 -> NULL
+Deleting 20...
+30 -> 10 -> NULL
+Searching 10: Found 
+
+stack example:
+	push(10);
+    push(20);
+    push(30);
+
+output:
+30 20 10
+Popped: 30
+20 10
+Search 10: Found
